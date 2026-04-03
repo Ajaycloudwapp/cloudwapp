@@ -1,0 +1,64 @@
+.about-section {
+  background: linear-gradient(180deg, rgba(30, 41, 59, 0.5) 0%, transparent 100%);
+}
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.about-text h2 { margin-bottom: 1.5rem; }
+.about-text p { font-size: 1.05rem; color: var(--cw-text-secondary); margin-bottom: 1.5rem; line-height: 1.8; }
+.about-text strong { color: var(--cw-accent); font-weight: 600; }
+
+.about-values {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.value-item {
+  text-align: center;
+  padding: 1.5rem;
+  border-radius: 8px;
+  background: rgba(6, 182, 212, 0.05);
+  border: 1px solid rgba(6, 182, 212, 0.1);
+  transition: all 0.3s ease;
+}
+.value-item:hover { background: rgba(6, 182, 212, 0.1); border-color: var(--cw-accent); transform: translateY(-4px); }
+.value-icon { font-size: 2rem; display: block; margin-bottom: 0.5rem; }
+.value-item h4 { font-size: 1rem; margin-bottom: 0.5rem; color: var(--cw-text-primary); }
+.value-item p { font-size: 0.85rem; color: var(--cw-text-secondary); margin: 0; }
+
+.about-card {
+  padding: 2.5rem; border-radius: 12px;
+  background: var(--cw-card-bg);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--cw-glass-border);
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.stat-box {
+  text-align: center; padding: 1.5rem; border-radius: 8px;
+  background: rgba(6, 182, 212, 0.05);
+  border: 1px solid rgba(6, 182, 212, 0.1);
+  transition: all 0.3s ease;
+}
+.stat-box:hover { background: rgba(6, 182, 212, 0.1); border-color: var(--cw-accent); transform: translateY(-4px); }
+
+.stat-box h3 {
+  background: var(--cw-gradient-primary);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  background-clip: text; font-size: 2rem; margin-bottom: 0.5rem;
+}
+.stat-box p { font-size: 0.9rem; color: var(--cw-text-secondary); margin: 0; }
+
+@media (max-width: 1024px) {
+  .about-content { grid-template-columns: 1fr; gap: 2rem; }
+  .about-values { grid-template-columns: 1fr; }
+}

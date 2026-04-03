@@ -1,0 +1,64 @@
+.faq-section { background: linear-gradient(180deg, transparent 0%, rgba(30, 41, 59, 0.3) 100%); }
+
+
+
+.faq-content { display: flex; flex-direction: column; gap: 1rem; }
+
+.faq-item {
+  border-radius: 12px;
+  background: var(--cw-card-bg);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--cw-glass-border);
+  overflow: hidden; transition: all 0.3s ease;
+}
+.faq-item:hover { border-color: var(--cw-accent); }
+
+.faq-question {
+  width: 100%; padding: 1.5rem 2rem;
+  background: none; border: none;
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 1rem; cursor: pointer;
+  font-family: inherit; font-size: 1.05rem; font-weight: 600;
+  color: var(--cw-text-primary); text-align: left;
+  transition: all 0.3s ease;
+}
+.faq-question:hover { color: var(--cw-accent); }
+
+.chevron { transition: transform 0.3s ease; flex-shrink: 0; color: var(--cw-accent); }
+.chevron.open { transform: rotate(180deg); }
+
+.faq-answer {
+  padding: 0 2rem 1.5rem;
+  animation: slideInDown 0.3s ease;
+}
+.faq-answer p { color: var(--cw-text-secondary); line-height: 1.7; font-size: 0.95rem; margin: 0; }
+
+.faq-sidebar { display: flex; flex-direction: column; gap: 1.5rem; position: sticky; top: 100px; }
+
+.faq-card {
+  padding: 2rem; border-radius: 12px;
+  background: var(--cw-card-bg);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--cw-glass-border);
+}
+.faq-card h3 { margin-bottom: 0.75rem; color: var(--cw-text-primary); font-size: 1.2rem; }
+.faq-card p { color: var(--cw-text-secondary); font-size: 0.95rem; margin-bottom: 1.5rem; }
+.faq-card .btn { width: 100%; justify-content: center; }
+
+.faq-card.highlight {
+  border-color: rgba(139, 92, 246, 0.2);
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.08) 0%, var(--cw-card-bg) 100%);
+}
+.faq-card.highlight ul { list-style: none; display: flex; flex-direction: column; gap: 1rem; }
+.faq-card.highlight li { font-size: 0.9rem; color: var(--cw-text-secondary); line-height: 1.5; }
+.faq-card.highlight li strong { color: var(--cw-accent); display: block; margin-bottom: 0.25rem; }
+
+@media (max-width: 1024px) {
+  .faq-container { grid-template-columns: 1fr; }
+  .faq-sidebar { position: static; }
+}
+@media (max-width: 768px) {
+  .faq-question { padding: 1.25rem 1.5rem; font-size: 0.95rem; }
+  .faq-answer { padding: 0 1.5rem 1.25rem; }
+  .faq-card { padding: 1.5rem; }
+}
